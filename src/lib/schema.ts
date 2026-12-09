@@ -46,12 +46,11 @@ const featuredReviews: { author: string; body: string; rating: number }[] = [
   },
 ];
 
-// Sitewide LocalBusiness — rendered once in the root layout. Typed as both a
-// CleaningService and a HousePainter now that interior painting is offered.
+// Sitewide LocalBusiness — rendered once in the root layout.
 export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": ["CleaningService", "HousePainter"],
+    "@type": "CleaningService",
     "@id": `${business.siteUrl}/#business`,
     name: business.name,
     description: businessDescription,

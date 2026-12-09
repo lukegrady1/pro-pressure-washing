@@ -22,7 +22,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata: Metadata = pageMeta({
   title: "Pro Pressure Washing Service Holden Worcester Shrewsbury MA",
   description:
-    "Pro Pressure Washing: pressure washing service, gutter cleaning service, exterior house washing, driveway pressure washing in Holden, Worcester & Shrewsbury, MA.",
+    "Pro Pressure Washing: pressure washing, streak-free window cleaning, gutter cleaning, house & driveway washing in Holden, Worcester & Shrewsbury, MA.",
   path: "/",
 });
 
@@ -118,7 +118,7 @@ export default async function HomePage() {
       <Section className="bg-neutral-50">
         <SectionHeading
           title="Frequently Asked Questions"
-          intro="Common questions about our pressure washing, gutter cleaning, exterior washing and interior painting services in Holden, Worcester & Shrewsbury, MA."
+          intro="Common questions about our pressure washing, window cleaning, gutter cleaning and exterior washing services in Holden, Worcester & Shrewsbury, MA."
         />
         <div className="mx-auto max-w-3xl">
           <Accordion items={homeFaqs} />

@@ -102,6 +102,82 @@ export const residentialServices: ServicePage[] = [
     related: ["roof-cleaning-worcester-ma", "soft-washing-worcester-ma", "window-cleaning-worcester-ma"],
   },
   {
+    slug: "window-cleaning-worcester-ma",
+    category: "residential",
+    navLabel: "Window Cleaning",
+    keyword: "window cleaning Worcester MA",
+    title: "Window Cleaning Worcester MA | Streak-Free Shine",
+    metaDescription:
+      "Interior & exterior window cleaning in Worcester, MA. Streak-free glass, screens, tracks & skylights for homes and storefronts. Free quote: (508) 736-0089.",
+    h1: "Window Cleaning in Worcester, MA",
+    kicker: "Interior & Exterior Glass",
+    excerpt:
+      "Streak-free windows inside and out — glass, screens, tracks and skylights — so your home or storefront lets in all the light it should.",
+    image: "/images/2015/07/After-power-washing-house-Leicester-MA-2.webp",
+    imageAlt: "Home with freshly cleaned windows in Worcester, MA — Pro Pressure Washing",
+    intro: [
+      "Clean windows change how a whole home or storefront feels — more light, a clearer view, and a finished look that a freshly washed house exterior deserves. Our window cleaning covers glass inside and out across Worcester and the surrounding towns, hand-detailing the glass and frames for a genuinely streak-free result, not a quick spray-and-rinse.",
+      "It's the perfect finishing touch after a house wash, and a service homeowners and small businesses schedule on its own each spring and fall to keep the whole property looking sharp.",
+    ],
+    sections: [
+      {
+        h2: "Inside and out, streak-free",
+        body: [
+          "We clean exterior glass, and — when you'd like — interior glass too, along with the frames and sills. Our window cleaning process removes hard-water spots, pollen, salt film, cobwebs and the general haze that builds up over the seasons, finishing each pane so there are no streaks left when the low afternoon sun hits them.",
+        ],
+      },
+      {
+        h2: "Screens, tracks and skylights",
+        body: [
+          "Windows are more than glass. We wipe down screens, clear the dirt and dead bugs out of the tracks, and reach the high, awkward windows and skylights that homeowners can't safely get to. For roofs with skylights, we clean the glass while we're up there for a roof soft wash, so it all gets done in one visit.",
+        ],
+      },
+      {
+        h2: "Homes and storefronts across Worcester County",
+        body: [
+          "Bright, spotless glass matters as much for a business as it does for a home — it's the first thing a customer notices. We provide window cleaning for houses, condos, offices and storefronts, on a one-time basis or a recurring seasonal schedule, so your glass always looks its best.",
+        ],
+      },
+      {
+        h2: "Why professional window cleaning looks different",
+        body: [
+          "Most streaky windows aren't dirty so much as poorly dried — DIY cleaning leaves detergent film and lint behind that show up the moment the sun hits at an angle. Our window cleaning uses professional squeegee technique and the right solution to pull the water and grime off cleanly, so there's no film, no lint and no streaks left in the corners.",
+          "It also lasts. Because we clean the frames, sills and tracks — not just the glass — dirt doesn't immediately wash back down onto a freshly cleaned pane in the next rain. That attention to the whole window is the difference between glass that looks clean for a day and glass that stays clear for the season.",
+        ],
+      },
+    ],
+    benefits: [
+      "Streak-free hand-detailed glass, inside and out",
+      "Screens, sills and tracks cleaned too",
+      "Skylights and hard-to-reach windows handled safely",
+      "The perfect finish after a house wash",
+      "One-time or recurring seasonal service",
+    ],
+    faqs: [
+      {
+        q: "Do you clean the inside of the windows too?",
+        a: "Yes — we offer interior and exterior window cleaning. Many homeowners do exterior only in spring and both inside and out for a deeper seasonal clean. Just let us know what you'd like.",
+      },
+      {
+        q: "Can you reach high windows and skylights?",
+        a: "Yes. We have the equipment to safely clean high, hard-to-reach windows and skylights, including glass on second and third stories that you can't get to from a ladder.",
+      },
+      {
+        q: "Do you clean windows for storefronts and offices?",
+        a: "We do. Clean storefront glass makes a big difference to customers — we clean commercial windows on a one-time or recurring schedule.",
+      },
+      {
+        q: "How often should windows be cleaned?",
+        a: "Twice a year — spring and fall — keeps most homes looking their best, clearing winter grime and salt in spring and pollen and summer film in fall. Storefronts and homes on busy or dusty roads often want it more frequently.",
+      },
+      {
+        q: "How much does window cleaning cost?",
+        a: "It depends on the number and type of windows and whether you want interior and exterior, so we quote each home or business. Fill out our quick quote form or call (508) 736-0089 for a fast, free quote.",
+      },
+    ],
+    related: ["house-washing-worcester-ma", "gutter-cleaning-worcester-ma", "roof-cleaning-worcester-ma"],
+  },
+  {
     slug: "soft-washing-worcester-ma",
     category: "residential",
     navLabel: "Soft Washing",
@@ -486,169 +562,6 @@ export const residentialServices: ServicePage[] = [
       },
     ],
     related: ["house-washing-worcester-ma", "roof-cleaning-worcester-ma", "window-cleaning-worcester-ma"],
-  },
-  {
-    slug: "window-cleaning-worcester-ma",
-    category: "residential",
-    navLabel: "Window Cleaning",
-    keyword: "window cleaning Worcester MA",
-    title: "Window Cleaning Worcester MA | Streak-Free Shine",
-    metaDescription:
-      "Interior & exterior window cleaning in Worcester, MA. Streak-free glass, screens, tracks & skylights for homes and storefronts. Free quote: (508) 736-0089.",
-    h1: "Window Cleaning in Worcester, MA",
-    kicker: "Interior & Exterior Glass",
-    excerpt:
-      "Streak-free windows inside and out — glass, screens, tracks and skylights — so your home or storefront lets in all the light it should.",
-    image: "/images/2015/07/After-power-washing-house-Leicester-MA-2.webp",
-    imageAlt: "Home with freshly cleaned windows in Worcester, MA — Pro Pressure Washing",
-    intro: [
-      "Clean windows change how a whole home or storefront feels — more light, a clearer view, and a finished look that a freshly washed house exterior deserves. Our window cleaning covers glass inside and out across Worcester and the surrounding towns, hand-detailing the glass and frames for a genuinely streak-free result, not a quick spray-and-rinse.",
-      "It's the perfect finishing touch after a house wash, and a service homeowners and small businesses schedule on its own each spring and fall to keep the whole property looking sharp.",
-    ],
-    sections: [
-      {
-        h2: "Inside and out, streak-free",
-        body: [
-          "We clean exterior glass, and — when you'd like — interior glass too, along with the frames and sills. Our window cleaning process removes hard-water spots, pollen, salt film, cobwebs and the general haze that builds up over the seasons, finishing each pane so there are no streaks left when the low afternoon sun hits them.",
-        ],
-      },
-      {
-        h2: "Screens, tracks and skylights",
-        body: [
-          "Windows are more than glass. We wipe down screens, clear the dirt and dead bugs out of the tracks, and reach the high, awkward windows and skylights that homeowners can't safely get to. For roofs with skylights, we clean the glass while we're up there for a roof soft wash, so it all gets done in one visit.",
-        ],
-      },
-      {
-        h2: "Homes and storefronts across Worcester County",
-        body: [
-          "Bright, spotless glass matters as much for a business as it does for a home — it's the first thing a customer notices. We provide window cleaning for houses, condos, offices and storefronts, on a one-time basis or a recurring seasonal schedule, so your glass always looks its best.",
-        ],
-      },
-      {
-        h2: "Why professional window cleaning looks different",
-        body: [
-          "Most streaky windows aren't dirty so much as poorly dried — DIY cleaning leaves detergent film and lint behind that show up the moment the sun hits at an angle. Our window cleaning uses professional squeegee technique and the right solution to pull the water and grime off cleanly, so there's no film, no lint and no streaks left in the corners.",
-          "It also lasts. Because we clean the frames, sills and tracks — not just the glass — dirt doesn't immediately wash back down onto a freshly cleaned pane in the next rain. That attention to the whole window is the difference between glass that looks clean for a day and glass that stays clear for the season.",
-        ],
-      },
-    ],
-    benefits: [
-      "Streak-free hand-detailed glass, inside and out",
-      "Screens, sills and tracks cleaned too",
-      "Skylights and hard-to-reach windows handled safely",
-      "The perfect finish after a house wash",
-      "One-time or recurring seasonal service",
-    ],
-    faqs: [
-      {
-        q: "Do you clean the inside of the windows too?",
-        a: "Yes — we offer interior and exterior window cleaning. Many homeowners do exterior only in spring and both inside and out for a deeper seasonal clean. Just let us know what you'd like.",
-      },
-      {
-        q: "Can you reach high windows and skylights?",
-        a: "Yes. We have the equipment to safely clean high, hard-to-reach windows and skylights, including glass on second and third stories that you can't get to from a ladder.",
-      },
-      {
-        q: "Do you clean windows for storefronts and offices?",
-        a: "We do. Clean storefront glass makes a big difference to customers — we clean commercial windows on a one-time or recurring schedule.",
-      },
-      {
-        q: "How often should windows be cleaned?",
-        a: "Twice a year — spring and fall — keeps most homes looking their best, clearing winter grime and salt in spring and pollen and summer film in fall. Storefronts and homes on busy or dusty roads often want it more frequently.",
-      },
-      {
-        q: "How much does window cleaning cost?",
-        a: "It depends on the number and type of windows and whether you want interior and exterior, so we quote each home or business. Fill out our quick quote form or call (508) 736-0089 for a fast, free quote.",
-      },
-    ],
-    related: ["house-washing-worcester-ma", "gutter-cleaning-worcester-ma", "roof-cleaning-worcester-ma"],
-  },
-  {
-    slug: "interior-painting-worcester-ma",
-    category: "residential",
-    navLabel: "Interior Painting",
-    keyword: "interior painting Worcester MA",
-    title: "Interior Painting Worcester MA | Clean, Careful Work",
-    metaDescription:
-      "Professional interior painting in Worcester, MA. Walls, ceilings, trim & doors with careful prep, clean lines and no mess left behind. Call (508) 736-0089.",
-    h1: "Interior Painting in Worcester, MA",
-    kicker: "Residential Interior Painting",
-    excerpt:
-      "Fresh, even color on walls, ceilings, trim and doors — with the prep done right, clean lines, and your home left tidy when we're finished.",
-    image: "/images/work/interior-painting-supplies-sherwin-williams-worcester-county-ma.webp",
-    imageAlt: "Sherwin-Williams interior paint, brush, roller and tray ready for an interior painting job in Worcester County, MA — Pro Pressure Washing",
-    intro: [
-      "A fresh coat of paint is the fastest way to make a room feel new again, and it's the one home update where the prep matters more than the paint. Our interior painting covers walls, ceilings, trim, doors and closets for homes across Worcester and the surrounding towns, with the patching, sanding and masking done properly before any color goes on, so the finish looks smooth and stays that way.",
-      "Pro Pressure Washing customers already trust us on the outside of their homes. Interior painting lets us take care of the inside with the same care, honesty and clean, no-surprises approach — one call for the whole property.",
-    ],
-    sections: [
-      {
-        h2: "What we paint",
-        body: [
-          "Living rooms, bedrooms, kitchens, bathrooms, hallways and stairwells; ceilings; baseboards, window and door casings and crown molding; interior doors and closets; and finished basements. Whether it's a single accent wall, one room before guests arrive, or a whole-house repaint before you move in or list the home, our interior painting is scoped to exactly what you need — no more, no less.",
-        ],
-      },
-      {
-        h2: "Prep is most of the job",
-        body: [
-          "The difference between a paint job that looks great on day one and one that still looks great years later is almost entirely preparation. We fill nail holes and dings, repair small cracks and drywall blemishes, sand rough spots smooth, caulk gaps along trim, and prime where it's needed — bare patches, stains, or a big color change. Then we mask trim, outlets and fixtures and cover floors and furniture so the only thing that gets paint is the surface that's supposed to.",
-        ],
-      },
-      {
-        h2: "Clean lines and even color",
-        body: [
-          "We cut in by hand along ceilings, trim and corners for crisp, straight lines, then roll walls in consistent coats so the color lays down evenly without lap marks, drips or thin spots. Where the job calls for it we apply two full coats, because a single coat over a darker color or patched drywall almost always shows through once the light hits it. The result is the smooth, uniform finish you expect from a professional, not a touched-up look.",
-        ],
-      },
-      {
-        h2: "Quality paint, honest advice",
-        body: [
-          "We use quality, low-odor paints from brands you'd recognize, in the sheen that fits the room: flat or matte for ceilings and low-traffic walls, eggshell or satin for living areas, hallways and kids' rooms that need to be wiped down, and semi-gloss for trim, doors, kitchens and bathrooms. If you're not sure about a color or finish, we'll give you straightforward advice — we'd rather you love the result than repaint it in a year.",
-          "Pricing is simple and up front. We'll look at the rooms, the condition of the walls and the amount of trim, and give you a clear quote before any work starts — the same no-pressure approach we take with every service.",
-        ],
-      },
-      {
-        h2: "Respect for your home",
-        body: [
-          "Interior painting means we're working inside your living space, and we treat it that way. We show up on time, move and cover furniture, keep the work area contained, clean up at the end of every day, and put the room back together when we're done. You get a freshly painted room, not a mess to deal with afterward.",
-        ],
-      },
-    ],
-    benefits: [
-      "Thorough prep: patching, sanding, caulking and priming",
-      "Hand-cut lines and smooth, even coats",
-      "Walls, ceilings, trim, doors and closets",
-      "Quality low-odor paints in the right sheen",
-      "Furniture and floors protected, rooms cleaned up daily",
-      "Clear, honest quote before work starts",
-    ],
-    faqs: [
-      {
-        q: "Do I need to move my furniture before you arrive?",
-        a: "No. We'll move furniture toward the center of the room and cover it, along with the floors, before we start. If there are small or fragile items you'd rather handle yourself, clearing those ahead of time is a help, but the heavy lifting is on us.",
-      },
-      {
-        q: "Can you fix nail holes, cracks and dings in the walls?",
-        a: "Yes. Filling nail holes, patching small cracks and dings, sanding and spot-priming are a standard part of our prep on every interior painting job. Larger drywall repairs can usually be handled too — just point them out when we quote the job.",
-      },
-      {
-        q: "How long does it take to paint a room?",
-        a: "A typical bedroom or living room takes about a day, including prep and two coats on the walls. Ceilings, lots of trim, or a big color change add time. Whole-house projects are scheduled room by room so your home stays livable throughout.",
-      },
-      {
-        q: "Do you help choose colors?",
-        a: "We're happy to. We can give you practical advice on colors and sheens that work for the light and use of each room, and we'll always tell you honestly if a choice is likely to need extra coats or show wear quickly.",
-      },
-      {
-        q: "Is the paint safe for kids and pets?",
-        a: "We use quality low-odor paints, and we keep the rooms ventilated while we work. Most rooms are ready to be used again the same evening once the paint has dried to the touch.",
-      },
-      {
-        q: "How much does interior painting cost?",
-        a: "It depends on the number of rooms, ceiling height, the amount of trim and how much prep the walls need, so we quote each home individually. Fill out our quick quote form or call (508) 736-0089 for a fast, free quote.",
-      },
-    ],
-    related: ["house-washing-worcester-ma", "window-cleaning-worcester-ma", "gutter-cleaning-worcester-ma"],
   },
 ];
 

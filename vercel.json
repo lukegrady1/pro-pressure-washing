@@ -8,6 +8,9 @@
     { "source": "/frequently-asked-questions", "destination": "/faq/", "permanent": true },
     { "source": "/power-washing-shrewsbury-ma", "destination": "/pressure-washing-shrewsbury-ma/", "permanent": true },
     { "source": "/power-washing-northborough-ma", "destination": "/pressure-washing-northborough-ma/", "permanent": true },
-    { "source": "/power-washing-westborough-ma", "destination": "/pressure-washing-westborough-ma/", "permanent": true }
+    { "source": "/power-washing-westborough-ma", "destination": "/pressure-washing-westborough-ma/", "permanent": true },
+    { "source": "/interior-painting-worcester-ma", "destination": "/window-cleaning-worcester-ma/", "permanent": true },
+    { "source": "/interior-painting-holden-ma", "destination": "/window-cleaning-holden-ma/", "permanent": true },
+    { "source": "/interior-painting-shrewsbury-ma", "destination": "/window-cleaning-shrewsbury-ma/", "permanent": true }
   ]
 }

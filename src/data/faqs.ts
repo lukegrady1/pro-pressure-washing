@@ -35,8 +35,8 @@ export const faqs: Faq[] = [
     a: "Exterior house washing for vinyl siding is available, and the cleaning process is safe for both paint and landscaping when done correctly. Using the right amount of water pressure and professional cleaning solutions, vinyl siding is cleaned without peeling paint or harming nearby plants and shrubs. Extra precautions, like covering sensitive areas and rinsing plants before and after cleaning, help protect the landscaping during service. This approach gets rid of tough stains, dirt, and algae without causing damage to your home or yard.",
   },
   {
-    q: "Do you offer interior painting as well as pressure washing?",
-    a: "Yes. Along with exterior cleaning, we now offer interior painting for homes across Worcester County — walls, ceilings, trim, doors and closets, from a single room to a whole house. Prep is done properly (patching, sanding, caulking and priming), lines are cut in by hand, and furniture and floors are protected and the room is cleaned up when we're done. Many customers book painting alongside a house wash so the inside and outside get taken care of in one go. Call or use the quote form for a free estimate.",
+    q: "How often should I have my windows professionally cleaned?",
+    a: "For most homes in Worcester County, twice a year works best: once in spring to clear winter grime, salt film and the heavy pollen from our wooded towns, and again in fall before the low winter sun shows every streak. Homes on busy roads or under a lot of trees, and storefronts, often want it more often. We clean glass inside and out, plus screens, sills and tracks, and window cleaning is easy to add to a house wash so it's all done in one visit. Call or use the quote form for a free estimate.",
   },
   {
     q: "Do you offer driveway pressure washing for oil stains and other tough marks on concrete?",

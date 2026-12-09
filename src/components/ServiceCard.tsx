@@ -6,7 +6,9 @@ import { ArrowRightIcon, PaintRollerIcon } from "@/components/Icons";
 export function ServiceCard({ service }: { service: ServicePage }) {
   const href = `/${service.slug}/`;
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border border-black/5 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card-hover">
+    // An odd card left alone on the last row is centered: under the 2-column
+    // grid (below lg) and the 3-column grid (lg+).
+    <article className="group flex flex-col overflow-hidden rounded-2xl border border-black/5 bg-white shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card-hover max-lg:last:odd:col-span-2 max-lg:last:odd:w-[calc(50%-0.375rem)] max-lg:last:odd:justify-self-center sm:max-lg:last:odd:w-[calc(50%-0.875rem)] lg:[&:nth-child(3n+1):last-child]:col-start-2">
       <Link href={href} className="block overflow-hidden">
         <div className="aspect-[4/3] w-full overflow-hidden bg-neutral-100">
           {service.image ? (
@@ -47,7 +49,8 @@ export function ServiceCard({ service }: { service: ServicePage }) {
 }
 
 // Homepage grid shows the residential services — 2-up and compact on
-// mobile, 3-up on desktop.
+// mobile, 3-up on desktop. Order comes from residentialServices: house
+// washing (pressure washing) first, window cleaning second.
 export function ServicesGrid() {
   return (
     <div className="grid grid-cols-2 gap-3 sm:gap-7 lg:grid-cols-3">

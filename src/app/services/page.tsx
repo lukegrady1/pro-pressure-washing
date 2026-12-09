@@ -14,9 +14,9 @@ import { pageMeta } from "@/lib/seo";
 import { breadcrumbSchema } from "@/lib/schema";
 
 export const metadata: Metadata = pageMeta({
-  title: "Pressure Washing & Painting Services | Worcester MA",
+  title: "Pressure Washing & Window Cleaning | Worcester MA",
   description:
-    "Residential and commercial pressure washing plus interior painting in Worcester County, MA — houses, roofs, decks, concrete & more. Call (508) 736-0089.",
+    "Residential and commercial pressure washing and window cleaning in Worcester County, MA: houses, windows, roofs, decks & concrete. Call (508) 736-0089.",
   path: "/services/",
 });
 
@@ -31,14 +31,14 @@ export default function ServicesPage() {
       <JsonLd data={breadcrumbSchema(crumbs)} />
       <PageHeader
         title="Our Services"
-        subtitle="Residential and commercial exterior cleaning — plus interior painting — across Worcester County, MA."
+        subtitle="Residential and commercial exterior cleaning, from streak-free windows to siding, roofs and concrete, across Worcester County, MA."
         crumbs={crumbs}
       />
 
       <Section>
         <SectionHeading
           title="Residential Services"
-          intro="Safe, effective cleaning for every part of your home's exterior — and a fresh coat of paint inside."
+          intro="Safe, effective cleaning for every part of your home's exterior, from the roof and siding to streak-free windows."
         />
         <div className="grid grid-cols-2 gap-3 sm:gap-7 lg:grid-cols-3">
           {residentialServices.map((s) => (

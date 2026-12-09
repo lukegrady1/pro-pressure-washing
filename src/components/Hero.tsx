@@ -47,7 +47,8 @@ export default function Hero() {
             style={{ animationDelay: "0.15s" }}
           >
             Eco-friendly soft washing that safely restores your siding, roof,
-            deck, patio, and driveway — no harsh chemicals, no damage.
+            deck, patio, and driveway, plus streak-free window cleaning inside
+            and out.
           </p>
 
           {/* Actions */}

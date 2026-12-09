@@ -16,7 +16,7 @@ export function GET() {
   const lines = [
     `# ${business.name}`,
     "",
-    `> Family-owned, fully insured pressure washing, soft washing, gutter cleaning and interior painting company based in ${business.address.city}, MA, serving homes and businesses across Worcester County, Massachusetts. "${business.tagline}"`,
+    `> Family-owned, fully insured pressure washing, soft washing, window cleaning and gutter cleaning company based in ${business.address.city}, MA, serving homes and businesses across Worcester County, Massachusetts. "${business.tagline}"`,
     "",
     aboutParagraphs.join("\n\n"),
     "",

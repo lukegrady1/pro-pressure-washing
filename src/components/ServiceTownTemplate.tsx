@@ -13,7 +13,7 @@ import { serviceTownPages, type ServiceTownPage } from "@/data/serviceTowns";
 import { getTown } from "@/data/towns";
 import { breadcrumbSchema, serviceSchema, faqSchemaFrom } from "@/lib/schema";
 
-// A service in one town (e.g. interior painting in Holden). Same shape as the
+// A service in one town (e.g. window cleaning in Holden). Same shape as the
 // service template, but the schema and breadcrumbs are scoped to the town and
 // the sidebar links up to the parent service page and the town page.
 export default function ServiceTownTemplate({ page }: { page: ServiceTownPage }) {
@@ -213,7 +213,7 @@ export default function ServiceTownTemplate({ page }: { page: ServiceTownPage })
       )}
 
       <CtaStrip
-        text={`Ready for a fresh coat in ${town.name}? Get your free quote today.`}
+        text={`Ready for ${service.navLabel.toLowerCase()} in ${town.name}? Get your free quote today.`}
         buttons={[
           { label: "Get a Free Quote", href: "/contact-us/" },
           { label: `Call ${business.phone.display}`, href: `tel:${business.phone.tel}`, outline: true },

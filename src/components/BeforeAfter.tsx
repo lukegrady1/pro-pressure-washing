@@ -7,6 +7,9 @@ import { asset } from "@/lib/asset";
 // pointer capture so a single press-and-drag works uniformly for mouse, touch
 // and pen — and the images set draggable={false} so the browser's native
 // image-drag never hijacks the gesture (the old "it won't slide" bug).
+// touch-action: pan-y lets a vertical swipe that starts on a slider still
+// scroll the page on phones (the browser then fires pointercancel); a
+// horizontal swipe drags the divider.
 export default function BeforeAfter({
   before,
   after,
@@ -48,18 +51,24 @@ export default function BeforeAfter({
   return (
     <div
       ref={ref}
-      className="relative aspect-[16/9] w-full cursor-ew-resize touch-none select-none overflow-hidden rounded-2xl shadow-card ring-1 ring-black/5"
+      className="relative aspect-[16/9] w-full cursor-ew-resize touch-pan-y select-none overflow-hidden rounded-2xl shadow-card ring-1 ring-black/5"
       onPointerDown={(e) => {
-        e.currentTarget.setPointerCapture(e.pointerId);
         setDragging(true);
-        setFromClientX(e.clientX);
+        // Touch: wait for a move, so a scroll that starts here doesn't jump
+        // the divider. Mouse/pen: jump straight to the click point.
+        if (e.pointerType !== "touch") {
+          e.currentTarget.setPointerCapture(e.pointerId);
+          setFromClientX(e.clientX);
+        }
       }}
       onPointerMove={(e) => {
         if (dragging) setFromClientX(e.clientX);
       }}
       onPointerUp={(e) => {
         setDragging(false);
-        e.currentTarget.releasePointerCapture(e.pointerId);
+        if (e.currentTarget.hasPointerCapture(e.pointerId)) {
+          e.currentTarget.releasePointerCapture(e.pointerId);
+        }
       }}
       onPointerCancel={() => setDragging(false)}
     >
