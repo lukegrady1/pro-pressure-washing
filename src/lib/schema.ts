@@ -51,6 +51,8 @@ export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "HomeAndConstructionBusiness", // a LocalBusiness subtype; "CleaningService" is not a schema.org type and broke review snippets
+    // schema.org has no pressure-washing type; this names the trade.
+    additionalType: "http://www.productontology.org/id/Pressure_washing",
     "@id": `${business.siteUrl}/#business`,
     name: business.name,
     description: businessDescription,
