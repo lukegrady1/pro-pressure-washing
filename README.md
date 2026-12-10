@@ -55,7 +55,7 @@ without a visible CAPTCHA.
 
 - Unique title + meta description, canonical, Open Graph & Twitter tags per page
 - Exactly one `<h1>` per page; semantic HTML5 landmarks
-- JSON-LD: `CleaningService` (sitewide), `Service` (service + town pages),
+- JSON-LD: `HomeAndConstructionBusiness` (sitewide), `Service` (service + town pages),
   `FAQPage`, `BreadcrumbList`
 - `sitemap.xml` + `robots.txt` (auto-generated)
 - Descriptive, keyword-rich `alt` text; lazy-loaded below-the-fold images;

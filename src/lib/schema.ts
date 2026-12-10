@@ -50,7 +50,7 @@ const featuredReviews: { author: string; body: string; rating: number }[] = [
 export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "CleaningService",
+    "@type": "HomeAndConstructionBusiness", // a LocalBusiness subtype; "CleaningService" is not a schema.org type and broke review snippets
     "@id": `${business.siteUrl}/#business`,
     name: business.name,
     description: businessDescription,
