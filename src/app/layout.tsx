@@ -8,6 +8,8 @@ import JsonLd from "@/components/JsonLd";
 import ScrollToTop from "@/components/ScrollToTop";
 import { localBusinessSchema } from "@/lib/schema";
 import { asset } from "@/lib/asset";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { SiteAnalytics } from "@/components/SiteAnalytics";
 
 const roboto = Roboto({
   variable: "--font-roboto",
@@ -60,7 +62,9 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <SiteAnalytics />
       </body>
+      {process.env.NEXT_PUBLIC_GA_ID && <GoogleAnalytics gaId={process.env.NEXT_PUBLIC_GA_ID} />}
     </html>
   );
 }
