@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ChevronDownIcon } from "@/components/Icons";
+import { linkPhones } from "@/components/PhoneText";
 
 export type AccordionItem = { q: string; a: string };
 
@@ -38,7 +39,7 @@ export default function Accordion({ items }: { items: AccordionItem[] }) {
               }`}
             >
               <div className="overflow-hidden">
-                <div className="px-5 pb-5 text-sm leading-relaxed">{item.a}</div>
+                <div className="px-5 pb-5 text-sm leading-relaxed">{linkPhones(item.a)}</div>
               </div>
             </div>
           </div>
